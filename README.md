@@ -24,9 +24,6 @@ A zero-dependency C11 component: monotonic PCM frames on a sample-count clock, b
 ### [edge-efficiency-lab](https://github.com/jasoneplumb/edge-efficiency-lab) — whole-board energy and wake behavior
 An external shunt-and-Pico instrument, separate from the device under test, for measuring suspend, wake, and energy on edge boards. First target: the Arduino UNO Q (Qualcomm QRB2210 + STM32U585). Fixture in progress.
 
-### [speccheck](https://github.com/jasoneplumb/speccheck) — specification conformance for agent-built software
-For every ID a `SPEC.md` declares, find where code and tests cite it, join the test results, and report one evidence-backed status, with an optional judge that can only downgrade. Ships the spec-writing, spec-review, and spec-build agent skills used across these repositories.
-
 ## Performance and runtime foundations
 
 ### [cyclescope](https://github.com/jasoneplumb/cyclescope) — low-overhead C++ tracing
