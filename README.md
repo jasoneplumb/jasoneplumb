@@ -38,6 +38,9 @@ Header-only C++20 building blocks centered on a Chase-Lev work-stealing deque, p
 ### [cue](https://github.com/jasoneplumb/cue) — deterministic embedded execution
 One allocation-free C99 decision kernel runs in a phone shadow path, on microcontroller targets, and in offline replay. Recorded field traces (11k+ real-world steps, zero divergences), cross-architecture CI, and hardware-in-the-loop tests verify execution equivalence.
 
+### [tumbller](https://github.com/jasoneplumb/tumbller) — bare-metal real-time control
+Firmware for a self-balancing robot written in bare-metal C on an ATmega328P, with no Arduino core: a 200 Hz cascaded PID on a complementary filter, with tilt, voltage, and stall cutoffs and a watchdog. The control core is hardware-independent C11, so the same code runs on the host in closed-loop tests against a plant model fitted to logs recorded from the robot.
+
 ### [FIW](https://github.com/jasoneplumb/FIW) — measurement-driven machine learning
 Kinship verification using frozen face encoders and a lightweight learned head. Evaluation changed the architecture: fine-tuning underperformed the simpler frozen-encoder path. Family-disjoint held-out AUC-ROC: **0.784**.
 
