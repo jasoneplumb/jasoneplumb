@@ -41,11 +41,16 @@ Firmware for a self-balancing robot written in bare-metal C on an ATmega328P, wi
 ### [FIW](https://github.com/jasoneplumb/FIW) — measurement-driven machine learning
 Kinship verification using frozen face encoders and a lightweight learned head. Evaluation changed the architecture: fine-tuning underperformed the simpler frozen-encoder path. Family-disjoint held-out AUC-ROC: **0.784**.
 
+## AI agent execution authority
+
+[**Execution Authority Control Loop**](https://github.com/jasoneplumb/exe-auth-ctrl-loop) is an open-source research prototype for keeping AI-initiated actions within explicit limits. Models can propose or request an action. A separate controller applies policy, and only the execution gateway can carry out an approved action using a short-lived, single-use permission.
+
+This applies the same discipline as my performance work: define the boundary, record what happened, and verify the result independently. [Technical disclosure](https://doi.org/10.5281/zenodo.21894658).
+
 ## Other selected work
 
 - **[webmap.dev](https://github.com/jasoneplumb/webmap.dev)** — production TypeScript PWA for trail navigation and map exploration, with offline maps and live GPS position.
 - **[infobento.com](https://github.com/jasoneplumb/infobento.com)** — eInk information display: TypeScript web service plus ESP32 firmware, bench-verified on a reTerminal E1001.
-- **[Execution Authority Control Loop](https://github.com/jasoneplumb/exe-auth-ctrl-loop)** — deterministic host-owned control for AI-initiated effects, with policy applied outside the models. [Paper / DOI](https://doi.org/10.5281/zenodo.21894658).
 
 ## Engineering approach
 
