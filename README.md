@@ -15,13 +15,11 @@
   </tr>
 </table>
 
-**Make complexity measurable.** AI can generate options; evidence determines which are worth pursuing.
-
 Architect for products where hardware, firmware, and software must be designed together. Systems Architect at Edge Harmonics since 2025, prototyping embedded devices and measuring latency, throughput, and energy on hardware. Previously 20+ years at Intel as a software architect and hands-on C/C++ engineer: RealSense camera and motion-sensor pipelines for customers including 3D Systems, GPU/CPU performance tools, and pre-silicon runtime software. Eight US patents in AR/VR, 3D graphics, and performance analysis.
 
 Portland, OR · Berkeley, CA · [Website](https://www.jasoneplumb.com/) · [LinkedIn](https://www.linkedin.com/in/jasoneplumb/)
 
-## Edge AI, measured
+## Edge AI
 
 - **[spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice)**: CenterPoint LiDAR detection profiled on an RTX 2060. The bottleneck moves with the input: the sparse 3D stage took 80% of model time on the initial synthetic input; the dense 2D stage took 57–71% across 90 scans with points arranged on surfaces. Stage cost models tested on held-out scans; CPU offload of sparse processing measured. [Results](https://github.com/jasoneplumb/spatial-ai-perf-slice/blob/mainline/docs/MILESTONE-0.2.md)
 - **[rk3576-measurement-harness](https://github.com/jasoneplumb/rk3576-measurement-harness)**: NPU concurrency and quantization comparisons on a Rockchip RK3576, plus streaming keyword spotting with whole-board energy across duty cycles. Experiments are pre-registered; every result carries its coverage, provenance, and uncertainty. [Results](https://github.com/jasoneplumb/rk3576-measurement-harness/blob/main/docs/results-kws-stage6-energy.md)
