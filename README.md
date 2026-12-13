@@ -5,12 +5,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.infobento.com/"><img src="images/infobento-display.jpg" alt="InfoBento eInk display showing the date, weather, an on-this-day fact, and a quote" width="100%"></a>
+      <a href="https://www.infobento.com/"><img src="https://raw.githubusercontent.com/jasoneplumb/infobento.com/mainline/docs/images/infobento-display.jpg" alt="InfoBento eInk display showing the date, weather, an on-this-day fact, and a quote" width="100%"></a>
       <br><sub><b><a href="https://github.com/jasoneplumb/infobento.com">infobento.com</a></b>: eInk display (date, weather, on-this-day fact, quote) driven by a TypeScript web service and ESP32 firmware.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jasoneplumb/cue"><img src="images/cue-mcu-board.jpg" alt="Raspberry Pi Pico W on a battery-powered board with a buzzer, mounted on a LEGO plate" width="100%"></a>
-      <br><sub><b><a href="https://github.com/jasoneplumb/cue">cue</a></b>: the microcontroller target. The C99 decision kernel that runs on the phone also runs on a Pico W with a buzzer and a LiPo cell.</sub>
+      <a href="https://github.com/jasoneplumb/cue"><img src="https://raw.githubusercontent.com/jasoneplumb/cue/mainline/docs/images/cue-pico-board.jpg" alt="Raspberry Pi Pico W on a WuKong 2040 carrier with an 18650 cell, held to a LEGO plate with a rubber band" width="100%"></a>
+      <br><sub><b><a href="https://github.com/jasoneplumb/cue">cue</a></b>: the microcontroller target. The C99 decision kernel that runs on the phone also runs on a Pico W with a WuKong 2040 carrier (buzzer, LEDs, 18650 cell).</sub>
     </td>
   </tr>
 </table>
