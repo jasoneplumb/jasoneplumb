@@ -1,80 +1,63 @@
 # Jason E. Plumb
 
-**Independent Systems & Performance Architect · Edge AI · Embedded Systems · Computer Vision**
+**Systems Architect · Edge AI · Embedded · Perception**
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.infobento.com/"><img src="https://raw.githubusercontent.com/jasoneplumb/infobento.com/mainline/docs/images/infobento-display.jpg" alt="InfoBento eInk display showing the date, weather, an on-this-day fact, and a quote" width="100%"></a>
+      <br><sub><b><a href="https://github.com/jasoneplumb/infobento.com">infobento.com</a></b>: eInk display (date, weather, on-this-day fact, quote) driven by a TypeScript web service and ESP32 firmware.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jasoneplumb/cue"><img src="https://raw.githubusercontent.com/jasoneplumb/cue/mainline/docs/images/cue-pico-board.jpg" alt="Raspberry Pi Pico W on a WuKong 2040 carrier with an 18650 cell, held to a LEGO plate with a rubber band" width="100%"></a>
+      <br><sub><b><a href="https://github.com/jasoneplumb/cue">cue</a></b>: the microcontroller target. The C99 decision kernel that runs on the phone also runs on a Pico W with a WuKong 2040 carrier (buzzer, LEDs, 18650 cell).</sub>
+    </td>
+  </tr>
+</table>
 
 **Make complexity measurable.** AI can generate options; evidence determines which are worth pursuing.
 
-I work on performance-sensitive systems where the useful question is not just *is it fast?* but *where is the time (and energy) going, what resource is limiting it, and did the optimization preserve the intended result?*
+Architect for products where hardware, firmware, and software must be designed together. Systems Architect at Edge Harmonics since 2025, prototyping embedded devices and measuring latency, throughput, and energy on hardware. Previously 20+ years at Intel as a software architect and hands-on C/C++ engineer: RealSense camera and motion-sensor pipelines for customers including 3D Systems, GPU/CPU performance tools, and pre-silicon runtime software. Eight US patents in AR/VR, 3D graphics, and performance analysis.
 
-Across 26 years at Intel, I worked on GPU performance tooling, low-overhead instrumentation, developer platforms, embedded and sensor systems, pre-silicon software, computer vision, and runtime systems. I now combine that experience with AI-assisted analysis and reproducible measurement to help teams make consequential technical decisions.
+Portland, OR · Berkeley, CA · [Website](https://www.jasoneplumb.com/) · [LinkedIn](https://www.linkedin.com/in/jasoneplumb/)
 
-[Website](https://www.jasoneplumb.com/) · [LinkedIn](https://www.linkedin.com/in/jasoneplumb/)
+## Edge AI, measured
 
-## Latest work: edge AI, measured
+- **[spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice)**: CenterPoint LiDAR detection profiled on an RTX 2060. The bottleneck moves with the input: the sparse 3D stage took 80% of model time on the initial synthetic input; the dense 2D stage took 57–71% across 90 scans with points arranged on surfaces. Stage cost models tested on held-out scans; CPU offload of sparse processing measured. [Results](https://github.com/jasoneplumb/spatial-ai-perf-slice/blob/mainline/docs/MILESTONE-0.2.md)
+- **[rk3576-measurement-harness](https://github.com/jasoneplumb/rk3576-measurement-harness)**: NPU concurrency and quantization comparisons on a Rockchip RK3576, plus streaming keyword spotting with whole-board energy across duty cycles. Experiments are pre-registered; every result carries its coverage, provenance, and uncertainty. [Results](https://github.com/jasoneplumb/rk3576-measurement-harness/blob/main/docs/results-kws-stage6-energy.md)
+- **[edge-audio](https://github.com/jasoneplumb/edge-audio)**: deterministic C11 audio ingest on a sample-count clock, with bounded queues that announce loss, bit-exact host replay, and an ESP32-S3 adapter.
+- **[edge-efficiency-lab](https://github.com/jasoneplumb/edge-efficiency-lab)**: external shunt-and-Pico instrument for measuring suspend, wake, and energy on edge boards. First target: Arduino UNO Q. Fixture in progress.
 
-### [rk3576-measurement-harness](https://github.com/jasoneplumb/rk3576-measurement-harness) — NPU inference on the Radxa ROCK 4D
-Reproducible inference measurement on a Rockchip RK3576: a deterministic CNN baseline, NPU multi-context and process-level concurrency, and a keyword-spotting slice from model through live microphone, whole-device energy, and duty cycling. Experiments are pre-registered; every result carries its coverage, provenance, and uncertainty.
+## Runtime and embedded foundations
 
-### [spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice) — LiDAR 3D detection, stage by stage
-Structural profiling of CenterPoint on OpenPCDet with license-free synthetic scans. Density, NMS, and CPU sweeps show that input structure decides which stage dominates the frame, and corrected an earlier result that overstated the sparse backbone's share (80% vs. 29–43%).
-
-### [edge-audio](https://github.com/jasoneplumb/edge-audio) — deterministic audio ingest
-A zero-dependency C11 component: monotonic PCM frames on a sample-count clock, bounded queues with announced loss, and bit-exact host replay. Host and ESP-IDF (ESP32-S3) adapters; `v0.1.0` released.
-
-### [edge-efficiency-lab](https://github.com/jasoneplumb/edge-efficiency-lab) — whole-board energy and wake behavior
-An external shunt-and-Pico instrument, separate from the device under test, for measuring suspend, wake, and energy on edge boards. First target: the Arduino UNO Q (Qualcomm QRB2210 + STM32U585). Fixture in progress.
-
-## Performance and runtime foundations
-
-### [cyclescope](https://github.com/jasoneplumb/cyclescope) — low-overhead C++ tracing
-C++20 scope/function tracing with per-thread bounded buffers, Perfetto-compatible output, ThreadSanitizer coverage, and explicit overhead benchmarks against an untraced twin.
-
-### [taskloom](https://github.com/jasoneplumb/taskloom) — concurrency and runtime primitives
-Header-only C++20 building blocks centered on a Chase-Lev work-stealing deque, plus dependency events, streaming statistics, false-sharing isolation, and low-level hardware helpers with explicit memory-ordering contracts.
-
-### [cue](https://github.com/jasoneplumb/cue) — deterministic embedded execution
-One allocation-free C99 decision kernel runs in a phone shadow path, on microcontroller targets, and in offline replay. Recorded field traces (11k+ real-world steps, zero divergences), cross-architecture CI, and hardware-in-the-loop tests verify execution equivalence.
-
-### [tumbller](https://github.com/jasoneplumb/tumbller) — bare-metal real-time control
-Firmware for a self-balancing robot written in bare-metal C on an ATmega328P, with no Arduino core: a 200 Hz cascaded PID on a complementary filter, with tilt, voltage, and stall cutoffs and a watchdog. The control core is hardware-independent C11, so the same code runs on the host in closed-loop tests against a plant model fitted to logs recorded from the robot.
-
-### [FIW](https://github.com/jasoneplumb/FIW) — measurement-driven machine learning
-Kinship verification using frozen face encoders and a lightweight learned head. Evaluation changed the architecture: fine-tuning underperformed the simpler frozen-encoder path. Family-disjoint held-out AUC-ROC: **0.784**.
+- **[cue](https://github.com/jasoneplumb/cue)**: one allocation-free C99 decision kernel running on phone, microcontroller, and offline replay. Equivalence verified with field traces (11k+ real-world steps, zero divergences), cross-architecture CI, and hardware-in-the-loop tests.
+- **[cyclescope](https://github.com/jasoneplumb/cyclescope)**: C++20 tracing with per-thread bounded buffers, Perfetto output, and overhead benchmarks against an untraced twin.
+- **[taskloom](https://github.com/jasoneplumb/taskloom)**: header-only C++20 concurrency primitives, centered on a Chase-Lev work-stealing deque with explicit memory-ordering contracts.
+- **[tumbller](https://github.com/jasoneplumb/tumbller)**: bare-metal C firmware for a self-balancing robot on an ATmega328P: 200 Hz cascaded PID with a watchdog. The hardware-independent C11 control core runs closed-loop on the host against a plant model fitted to robot logs.
+- **[FIW](https://github.com/jasoneplumb/FIW)**: kinship verification with frozen face encoders and a lightweight learned head. Evaluation showed fine-tuning underperformed the simpler path; family-disjoint held-out AUC-ROC **0.784**.
+- **[webmap.dev](https://github.com/jasoneplumb/webmap.dev)**: production TypeScript PWA for trail navigation, with offline maps and live GPS position.
 
 ## AI agent execution authority
 
-[**Execution Authority Control Loop**](https://github.com/jasoneplumb/exe-auth-ctrl-loop) is an open-source research prototype for keeping AI-initiated actions within explicit limits. Models can propose or request an action. A separate controller applies policy, and only the execution gateway can carry out an approved action using a short-lived, single-use permission.
-
-This applies the same discipline as my performance work: define the boundary, record what happened, and verify the result independently. [Technical disclosure](https://doi.org/10.5281/zenodo.21894658).
-
-## Other selected work
-
-- **[webmap.dev](https://github.com/jasoneplumb/webmap.dev)** — production TypeScript PWA for trail navigation and map exploration, with offline maps and live GPS position.
-- **[infobento.com](https://github.com/jasoneplumb/infobento.com)** — eInk information display: TypeScript web service plus ESP32 firmware, bench-verified on a reTerminal E1001.
+[**Execution Authority Control Loop**](https://github.com/jasoneplumb/exe-auth-ctrl-loop) ([v0.4.0](https://github.com/jasoneplumb/exe-auth-ctrl-loop/tree/v0.4.0)): open-source research prototype for keeping AI-initiated actions within explicit limits. Models propose; a separate controller applies policy; only the execution gateway carries out an approved action, using a short-lived, single-use permission. Signed approvals and synchronous revocation. [Defensive disclosure](https://doi.org/10.5281/zenodo.21894658)
 
 ## Engineering approach
 
 1. Freeze a representative workload and correctness check.
 2. Define the latency, throughput, or energy boundary precisely.
-3. Instrument enough of the pipeline to explain the baseline.
-4. Distinguish compute, memory, synchronization, and data-movement limits.
-5. Optimize the measured bottleneck rather than the most interesting code.
-6. Rerun the same workload and correctness checks after each material change.
+3. Instrument enough to explain the baseline, and separate compute, memory, synchronization, and data-movement limits.
+4. Optimize the measured bottleneck, then rerun the same workload and checks.
 
-## Earlier systems work
+## Intel, 1999 – 2025
 
-At Intel, I worked across:
+Software Architect.
 
-- Performance analysis and observability: timeline visualization, tracing, sampling, compiler-assisted instrumentation, ETW, symbolic stacks, DXR, and GPU memory analysis
-- Intel(R) RealSense(TM) firmware, SDK/API design, sensor pipelines, IMU capability, and 3D scanning workflows
-- Pre-silicon firmware, emulation, SDKs, host/device messaging, lock-free scheduling, and OpenCL simulation for Larrabee
-- Camera-driven spatial computing, 3D graphics, and technology standardized as ECMA-363 Universal 3D
+- **RealSense and spatial computing:** lead developer on Intel® RealSense™ camera/sensor drivers, SDK, examples, and documentation. Partnered with 3D Systems on face and object scanning. Co-invented Portable Virtual Reality and Augmented Reality System. Led the Shockwave 3D extension to Macromedia Director 8.5; later contributed to Universal 3D (ECMA-363), the format Adobe Acrobat 7 used for interactive 3D in PDF.
+- **Performance tooling:** timeline visualization for traced multithreaded execution in GPA Task Analyzer; very-low-overhead compiler instrumentation, with tracing for sequence and sampling for representative statistics. ETW capture, symbolic stack analysis, DXR frameworks, GPU memory analysis, and Clang-based graphics-API capture generation.
+- **Embedded and pre-silicon:** firmware, emulation, SDKs, and host/device messaging for Larrabee, with lock-free scheduling and a from-scratch OpenCL simulator to validate runtime behavior before hardware existed.
 
-Patents:
+**Patents:** eight US patents across six inventions, assigned to Intel: US 6771841 (Bounding Shape for a Collection of Points), 6927757 (Camera Driven Virtual Workspace Management), 6975328 / 7098925 / 7245305 (Shading of Images Using Texture), 7113618 (Portable Virtual Reality), 7301547 (Augmented Reality System), 8826234 (Relational Modeling for Performance Analysis of Multi-Core Processors).
 
-- **US 6771841: Determining a bounding shape for a collection of points**
-- **US 6927757: Camera driven virtual workspace management**
-- **US 6975328, 7098925, 7245305: Shading of images using texture**
-- **US 7113618: Portable Virtual Reality**
-- **US 7301547: Augmented Reality System**
-- **US 8826234: Relational Modeling for Performance Analysis of Multi-Core Processors**
+**Awards:** Intel Achievement Award (processor-scalable 3D playback on the web) • PAE Excellence Award • PCV, DPD, VCSD, and Visual Computing Products Recognition Awards (RealSense capture and SDK, lock-free scheduler, OpenCL on Android/Atom).
+
+**Education:** B.S., Computer Science and Engineering, Santa Clara University. Certifications: AI Everywhere (Intel), Neural Networks Theory and Applications (Udemy), Certified Scrum Product Owner (Scrum Alliance).
