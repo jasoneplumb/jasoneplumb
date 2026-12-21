@@ -49,16 +49,9 @@ The RK3576 experiments are pre-registered, and each result records its coverage,
 
 [**Execution Authority Control Loop**](https://github.com/jasoneplumb/exe-auth-ctrl-loop) ([v0.4.0](https://github.com/jasoneplumb/exe-auth-ctrl-loop/tree/v0.4.0)): open-source research prototype for keeping AI-initiated actions within explicit limits. Models propose; a separate controller applies policy; only the execution gateway carries out an approved action, using a short-lived, single-use permission. Signed approvals and synchronous revocation. [Defensive disclosure](https://doi.org/10.5281/zenodo.21894658)
 
-## How I work
-
-1. **Frame the decision.** State what the system must achieve, freeze a representative workload and correctness check, and define the latency, throughput, or energy boundary.
-2. **Test the alternatives.** Instrument enough to explain the baseline and to separate compute, memory, synchronization, and data-movement limits.
-3. **Challenge the result.** Check AI-assisted conclusions against instrumentation and controlled experiments, and state the uncertainty, costs, and tradeoffs.
-4. **Recommend a path.** Optimize the measured bottleneck, rerun the same workload and checks, and hand off the decision with its evidence.
-
 ## Intel, 1999 – 2025
 
-Software Architect.
+Software Architect
 
 - **RealSense and spatial computing:** high-throughput, low-latency camera and motion-capture pipelines, traced from sensor and firmware up through application software. Lead developer on Intel® RealSense™ camera/sensor drivers, SDK, examples, and documentation. Partnered with 3D Systems on face and object scanning. Co-invented Portable Virtual Reality and Augmented Reality System. Led the Shockwave 3D extension to Macromedia Director 8.5; later contributed to Universal 3D (ECMA-363), the format Adobe Acrobat 7 used for interactive 3D in PDF.
 - **Performance tooling:** timeline visualization for traced multithreaded execution in GPA Task Analyzer; very-low-overhead compiler instrumentation, with tracing for sequence and sampling for representative statistics. ETW capture, symbolic stack analysis, DXR frameworks, GPU memory analysis, and Clang-based graphics-API capture generation.
