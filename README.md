@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.infobento.com/"><img src="docs/images/infobento-display-thumb.jpg" alt="InfoBento eInk display on a desk below a monitor running the InfoBento editor, both showing the date, a horoscope reading, and hourly and daily forecasts" width="100%"></a>
+      <a href="https://www.infobento.com/"><img src="docs/images/infobento-editor-display-thumb.jpg" alt="InfoBento eInk display on a desk below a monitor running the InfoBento editor, both showing the date, a horoscope reading, and hourly and daily forecasts" width="100%"></a>
       <br><sub><b><a href="https://github.com/jasoneplumb/infobento.com">infobento.com</a></b>: eInk display (date, horoscope reading, hourly and daily forecasts) laid out in the web editor shown above it, driven by a TypeScript web service and ESP32 firmware.</sub>
     </td>
     <td width="50%" valign="top">
