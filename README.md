@@ -38,12 +38,9 @@ The RK3576 experiments are pre-registered, and each result records its coverage,
 
 ## Runtime and embedded foundations
 
-- **[cue](https://github.com/jasoneplumb/cue)**: one allocation-free C99 decision kernel running on phone, microcontroller, and offline replay. Over eight instrumented rides, 11,300 phone-to-microcontroller steps were compared with zero divergences; cross-architecture CI and hardware-in-the-loop tests cover the rest.
 - **[cyclescope](https://github.com/jasoneplumb/cyclescope)**: C++20 tracing with per-thread bounded buffers, Perfetto output, and overhead benchmarks against an untraced twin.
 - **[taskloom](https://github.com/jasoneplumb/taskloom)**: header-only C++20 concurrency primitives, centered on a Chase-Lev work-stealing deque with explicit memory-ordering contracts.
 - **[tumbller](https://github.com/jasoneplumb/tumbller)**: bare-metal C firmware for a self-balancing robot on an ATmega328P: 200 Hz cascaded PID with a watchdog. The hardware-independent C11 control core runs closed-loop on the host against a plant model fitted to robot logs.
-- **[FIW](https://github.com/jasoneplumb/FIW)**: kinship verification with frozen face encoders and a lightweight learned head. Evaluation showed fine-tuning underperformed the simpler path; family-disjoint held-out AUC-ROC **0.784**.
-- **[webmap.dev](https://github.com/jasoneplumb/webmap.dev)**: production TypeScript PWA for trail navigation, with offline maps and live GPS position.
 
 ## AI agent execution authority
 
