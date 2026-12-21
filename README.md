@@ -1,7 +1,3 @@
-# Jason E. Plumb
-
-**Systems Architect · Edge AI · Embedded · Perception**
-
 <table>
   <tr>
     <td width="50%" valign="top">
