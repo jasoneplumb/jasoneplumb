@@ -15,8 +15,6 @@ Architect for products where hardware, firmware, and software must be designed t
 
 I use AI to explore options quickly and measurement to decide between them: test the alternatives on a representative workload, report what was measured separately from what was inferred, and recommend a path with the evidence attached.
 
-Portland, OR · Berkeley, CA · [Website](https://www.jasoneplumb.com/) · [LinkedIn](https://www.linkedin.com/in/jasoneplumb/)
-
 ## Edge AI
 
 - **[spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice)**: CenterPoint LiDAR detection profiled stage by stage on generated scans, with stage cost models tested on held-out inputs and CPU offload of sparse processing measured.
