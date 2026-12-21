@@ -11,7 +11,7 @@
   </tr>
 </table>
 
-Architect for products where hardware, firmware, and software must be designed together. Systems Architect at Edge Harmonics since 2025, prototyping embedded devices and measuring latency, throughput, and energy on hardware. Previously 20+ years at Intel as a software architect and hands-on C/C++ engineer: RealSense camera and motion-sensor pipelines for customers including 3D Systems, GPU/CPU performance tools, and pre-silicon runtime software. Eight US patents in AR/VR, 3D graphics, and performance analysis.
+Architect for products where hardware, firmware, and software must be designed together. Prototyping embedded devices and measuring latency, throughput, and energy on hardware. Previously 20+ years at Intel as a software architect and hands-on C/C++ engineer: RealSense camera and motion-sensor pipelines for customers including 3D Systems, GPU/CPU performance tools, and pre-silicon runtime software. Eight US patents in AR/VR, 3D graphics, and performance analysis.
 
 I use AI to explore options quickly and measurement to decide between them: test the alternatives on a representative workload, report what was measured separately from what was inferred, and recommend a path with the evidence attached.
 
