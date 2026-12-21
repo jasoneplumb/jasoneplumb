@@ -5,12 +5,12 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.infobento.com/"><img src="https://raw.githubusercontent.com/jasoneplumb/infobento.com/mainline/docs/images/infobento-display.jpg" alt="InfoBento eInk display showing the date, weather, an on-this-day fact, and a quote" width="100%"></a>
+      <a href="https://www.infobento.com/"><img src="docs/images/infobento-display-thumb.jpg" alt="InfoBento eInk display showing the date, weather, an on-this-day fact, and a quote" width="100%"></a>
       <br><sub><b><a href="https://github.com/jasoneplumb/infobento.com">infobento.com</a></b>: eInk display (date, weather, on-this-day fact, quote) driven by a TypeScript web service and ESP32 firmware.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jasoneplumb/cue"><img src="https://raw.githubusercontent.com/jasoneplumb/cue/mainline/docs/images/cue-pico-board.jpg" alt="Raspberry Pi Pico W on a WuKong 2040 carrier with an 18650 cell, held to a LEGO plate with a rubber band" width="100%"></a>
-      <br><sub><b><a href="https://github.com/jasoneplumb/cue">cue</a></b>: the microcontroller target. The C99 decision kernel that runs on the phone also runs on a Pico W with a WuKong 2040 carrier (buzzer, LEDs, 18650 cell).</sub>
+      <a href="https://www.webmap.dev/"><img src="docs/images/webmap-thumb.jpg" alt="webmap.dev in a browser on a portrait monitor, showing satellite imagery of Hillsboro, Oregon with labeled route overlays" width="100%"></a>
+      <br><sub><b><a href="https://github.com/jasoneplumb/webmap.dev">webmap.dev</a></b>: TypeScript PWA for GPS navigation and offline maps (satellite imagery with a route overlay shown), running with no account and no server-side user data.</sub>
     </td>
   </tr>
 </table>
