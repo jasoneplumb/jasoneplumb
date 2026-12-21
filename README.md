@@ -17,18 +17,6 @@ I use AI to explore options quickly and measurement to decide between them: test
 
 Portland, OR · Berkeley, CA · [Website](https://www.jasoneplumb.com/) · [LinkedIn](https://www.linkedin.com/in/jasoneplumb/)
 
-## Measured results
-
-| Question | Finding | Source |
-| --- | --- | --- |
-| Which stage limits CenterPoint LiDAR detection on an RTX 2060? | It depends on the input. The sparse 3D stage took 80% of model time on the first synthetic input; the dense 2D stage took 57–71% across 90 scans with points arranged on surfaces. | [spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice/blob/mainline/docs/MILESTONE-0.2.md) |
-| Can the sparse-backbone time be predicted? | A cost model built on channel-weighted active sites predicts held-out GPU time within −8% to +20%. | [spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice/blob/mainline/docs/MILESTONE-0.2.md) |
-| Is a CPU fallback for that stage viable? | No. On a 16-thread desktop CPU it runs 12–17× slower than on the GPU and would dominate the frame. | [spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice/blob/mainline/docs/MILESTONE-0.2.md) |
-| What does DDR frequency cost a ResNet50 NPU call on the RK3576? | About 7 ms per call, shown by pinning the frequency rather than by correlation. | [rk3576-measurement-harness](https://github.com/jasoneplumb/rk3576-measurement-harness/blob/main/docs/results-resnet50-ddr.md) |
-| How much energy does duty-cycled keyword spotting save? | At most 38 mW of whole-board power on a ~3.3 W board. | [rk3576-measurement-harness](https://github.com/jasoneplumb/rk3576-measurement-harness/blob/main/docs/results-kws-stage6-energy.md) |
-
-The RK3576 experiments are pre-registered, and each result records its coverage, provenance, and uncertainty.
-
 ## Edge AI
 
 - **[spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice)**: CenterPoint LiDAR detection profiled stage by stage on generated scans, with stage cost models tested on held-out inputs and CPU offload of sparse processing measured.
