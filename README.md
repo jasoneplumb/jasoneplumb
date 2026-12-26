@@ -1,3 +1,37 @@
+# Jason E. Plumb
+
+**Systems & Performance Architect | Spatial Computing · Edge AI · Embedded Systems · Observability**
+
+I design and build tools and systems for data driven decision making. My work spans hardware, firmware, runtimes, and application software, with a focus on measurable performance and reliable execution.
+
+Previously 26 years at Intel (1999–2025), working on RealSense camera and motion-sensor pipelines, CPU/GPU performance tools, and pre-silicon runtime software. Eight US patents in AR/VR, 3D graphics, and performance analysis.
+
+I use AI to explore alternatives quickly and measurement to decide between them. I distinguish demonstrated results from hypotheses, and document the evidence, limitations, and reproducible procedures.
+
+[Portfolio](https://jasoneplumb.com) · [Edge Harmonics](https://edgeharmonics.com) · [Published research](https://doi.org/10.5281/zenodo.21894658)
+
+## Selected engineering work
+
+### Spatial computing and edge AI
+
+- **[spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice)** — Stage-aware profiling of CenterPoint LiDAR detection, with synthetic-input cost models tested on held-out inputs and measured CPU offload. Structural profiling, not an accuracy or representative performance benchmark.
+- **[rk3576-measurement-harness](https://github.com/jasoneplumb/rk3576-measurement-harness)** — Reproducible Rockchip NPU concurrency, quantization, DDR-frequency, and keyword-spotting energy studies.
+- **[edge-efficiency-lab](https://github.com/jasoneplumb/edge-efficiency-lab)** — Independent instrumentation for whole-board energy and wake behavior, starting with Arduino UNO Q. Wake validation and measurement-fixture development.
+
+### Runtime systems and observability
+
+- **[cyclescope](https://github.com/jasoneplumb/cyclescope)** — C++20 tracing with bounded per-thread buffers, Perfetto output, and measured instrumentation overhead.
+- **[taskloom](https://github.com/jasoneplumb/taskloom)** — Header-only C++20 concurrency primitives, including a Chase–Lev work-stealing deque and explicit memory-ordering contracts.
+- **[edge-audio](https://github.com/jasoneplumb/edge-audio)** — Deterministic C11 audio ingestion, explicit sample clock, bounded queues, bit-exact host replay, and an ESP32-S3 adapter.
+- **[tumbller](https://github.com/jasoneplumb/tumbller)** — Bare-metal self-balancing robot firmware with cascaded PID control and host-side closed-loop plant simulation.
+
+### AI execution governance and verification
+
+- **[Execution Authority Control Loop](https://github.com/jasoneplumb/exe-auth-ctrl-loop)** — Open-source research prototype for fail-closed AI execution. Models propose actions; a separate authority controller and gateway enforce policy, short-lived single-use permissions, signed approvals, and synchronous revocation. [Defensive disclosure](https://doi.org/10.5281/zenodo.21894658) · [Software DOI](https://doi.org/10.5281/zenodo.21983061)
+- **[speccheck](https://github.com/jasoneplumb/speccheck)** — Deterministic specification conformance reporting linking requirements, implementation citations, and test results.
+
+## Applied systems
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -10,27 +44,6 @@
     </td>
   </tr>
 </table>
-
-Architect for products where hardware, firmware, and software must be designed together. Prototyping embedded devices and measuring latency, throughput, and energy on hardware. Previously 20+ years at Intel as a software architect and hands-on C/C++ engineer: RealSense camera and motion-sensor pipelines for customers including 3D Systems, GPU/CPU performance tools, and pre-silicon runtime software. Eight US patents in AR/VR, 3D graphics, and performance analysis.
-
-I use AI to explore options quickly and measurement to decide between them: test the alternatives on a representative workload, report what was measured separately from what was inferred, and recommend a path with the evidence attached.
-
-## Edge AI
-
-- **[spatial-ai-perf-slice](https://github.com/jasoneplumb/spatial-ai-perf-slice)**: CenterPoint LiDAR detection profiled stage by stage on generated scans, with stage cost models tested on held-out inputs and CPU offload of sparse processing measured.
-- **[rk3576-measurement-harness](https://github.com/jasoneplumb/rk3576-measurement-harness)**: test harness for a Rockchip RK3576: NPU concurrency, quantization, and DDR-frequency studies, plus streaming keyword spotting with whole-board energy across duty cycles.
-- **[edge-audio](https://github.com/jasoneplumb/edge-audio)**: deterministic C11 audio ingest on a sample-count clock, with bounded queues that announce loss, bit-exact host replay, and an ESP32-S3 adapter.
-- **[edge-efficiency-lab](https://github.com/jasoneplumb/edge-efficiency-lab)**: external shunt-and-Pico instrument for measuring suspend, wake, and energy on edge boards. First target: Arduino UNO Q. Fixture in progress.
-
-## Runtime and embedded foundations
-
-- **[cyclescope](https://github.com/jasoneplumb/cyclescope)**: C++20 tracing with per-thread bounded buffers, Perfetto output, and overhead benchmarks against an untraced twin.
-- **[taskloom](https://github.com/jasoneplumb/taskloom)**: header-only C++20 concurrency primitives, centered on a Chase-Lev work-stealing deque with explicit memory-ordering contracts.
-- **[tumbller](https://github.com/jasoneplumb/tumbller)**: bare-metal C firmware for a self-balancing robot on an ATmega328P: 200 Hz cascaded PID with a watchdog. The hardware-independent C11 control core runs closed-loop on the host against a plant model fitted to robot logs.
-
-## AI agent execution authority
-
-[**Execution Authority Control Loop**](https://github.com/jasoneplumb/exe-auth-ctrl-loop) ([v0.4.0](https://github.com/jasoneplumb/exe-auth-ctrl-loop/tree/v0.4.0)): open-source research prototype for keeping AI-initiated actions within explicit limits. Models propose; a separate controller applies policy; only the execution gateway carries out an approved action, using a short-lived, single-use permission. Signed approvals and synchronous revocation. [Defensive disclosure](https://doi.org/10.5281/zenodo.21894658)
 
 ## Intel, 1999 – 2025
 
