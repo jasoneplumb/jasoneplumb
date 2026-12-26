@@ -8,7 +8,7 @@ Previously 26 years at Intel (1999–2025), working on RealSense camera and moti
 
 I use AI to explore alternatives quickly and measurement to decide between them. I distinguish demonstrated results from hypotheses, and document the evidence, limitations, and reproducible procedures.
 
-[Portfolio](https://jasoneplumb.com) · [Edge Harmonics](https://edgeharmonics.com) · [Published research](https://doi.org/10.5281/zenodo.21894658)
+[Portfolio](https://jasoneplumb.com) · [Published research](https://doi.org/10.5281/zenodo.21894658)
 
 ## Selected engineering work
 
