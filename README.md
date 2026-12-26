@@ -28,7 +28,6 @@ I use AI to explore alternatives quickly and measurement to decide between them.
 ### AI execution governance and verification
 
 - **[Execution Authority Control Loop](https://github.com/jasoneplumb/exe-auth-ctrl-loop)** — Open-source research prototype for fail-closed AI execution. Models propose actions; a separate authority controller and gateway enforce policy, short-lived single-use permissions, signed approvals, and synchronous revocation. [Defensive disclosure](https://doi.org/10.5281/zenodo.21894658) · [Software DOI](https://doi.org/10.5281/zenodo.21983061)
-- **[speccheck](https://github.com/jasoneplumb/speccheck)** — Deterministic specification conformance reporting linking requirements, implementation citations, and test results.
 
 ## Applied systems
 
